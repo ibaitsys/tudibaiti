@@ -1,0 +1,732 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- HTML Meta Tags -->
+<title>Escolha seu pacote MassoClin</title>
+<meta name="description" content="Cartões-presente físicos entregues pessoalmente para relaxar quem você ama. Reserve direto pelo WhatsApp." />
+
+<!-- Facebook Meta Tags -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Escolha seu pacote MassoClin" />
+<meta property="og:description" content="Cartões-presente físicos entregues pessoalmente para relaxar quem você ama. Reserve direto pelo WhatsApp." />
+<meta property="og:url" content="https://ibaitsys.github.io/massoclin/" />
+<meta property="og:image" content="https://opengraph.b-cdn.net/production/images/13252996-5c78-498c-bd21-e03ef05b6ab2.jpg?token=UucwwnVryoq227fHsF2MVe-CjdEzw9cDGijDA-r3WJY&height=904&width=1200&expires=33298484330" />
+<meta property="og:site_name" content="MassoClin" />
+
+<!-- Twitter Meta Tags -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:domain" content="ibaitsys.github.io" />
+<meta property="twitter:url" content="https://ibaitsys.github.io/massoclin/" />
+<meta name="twitter:title" content="Escolha seu pacote MassoClin" />
+<meta name="twitter:description" content="Cartões-presente físicos entregues pessoalmente para relaxar quem você ama. Reserve direto pelo WhatsApp." />
+<meta name="twitter:image" content="https://opengraph.b-cdn.net/production/images/13252996-5c78-498c-bd21-e03ef05b6ab2.jpg?token=UucwwnVryoq227fHsF2MVe-CjdEzw9cDGijDA-r3WJY&height=904&width=1200&expires=33298484330" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fff;
+    --text:#222;
+    --muted:#757575;
+    --brand:#1e9153;
+    --brand-2:#2dbd6e;
+    --surface:#f6f6f6;
+    --border:#e7e7e7;
+    --warning:#b08968;
+    --star:#ffb400;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    line-height:1.5;
+  }
+  a{color:inherit;text-decoration:none}
+  .container{max-width:980px;margin:auto;padding:16px}
+  /* Header */
+  .topbar{
+    display:flex;align-items:center;gap:12px;
+    padding:10px 16px;border-bottom:1px solid var(--border);
+    position:sticky;top:0;background:#fff;z-index:20;
+  }
+  .logo{display:flex;gap:10px;align-items:center}
+  .logo-mark{
+    width:52px;height:52px;
+    border-radius:14px;
+    padding:4px;
+    border:1px solid var(--border);
+    background:#fff;
+    overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .logo-mark img{
+    width:100%;height:100%;
+    object-fit:cover;
+    transform:scale(1.2);
+    transform-origin:center;
+  }
+  .logo .title{font-weight:700;letter-spacing:.3px}
+  .pill{font-size:12px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
+  /* Hero gallery */
+  .gallery-wrap{
+    width:100%;
+    margin:18px 0 10px;
+    overflow:visible;
+    -ms-overflow-style:none;
+    scrollbar-width:none;
+  }
+  .gallery-wrap::-webkit-scrollbar{
+    display:none;
+  }
+  .gallery{
+    --gap:14px; --r-lg:22px; --r-sm:14px;
+    display:grid;
+    grid-template-columns:
+      clamp(280px, 35vw, 440px)
+      clamp(140px, 18vw, 210px)
+      clamp(224px, 28vw, 336px);
+    grid-template-rows: clamp(140px, 16vw, 182px) clamp(140px, 16vw, 182px);
+    grid-template-areas:
+      "a b c"
+      "a d c";
+    gap:var(--gap);
+    align-items:stretch;
+  }
+  .tile{
+    position:relative;
+    overflow:hidden;
+    border-radius:var(--r-sm);
+    margin:0;
+    min-width:0;
+  }
+  .tile img{
+    width:100%;height:100%;object-fit:cover;object-position:center;display:block;
+    transition:transform .35s ease;
+  }
+  .tile:hover img{transform:scale(1.03)}
+  .tile.a{grid-area:a;border-radius:var(--r-lg) 12px 12px var(--r-lg)}
+  .tile.b{grid-area:b}
+  .tile.d{grid-area:d}
+  .tile.c{grid-area:c;border-radius:var(--r-lg)}
+  .gallery-cta{
+    position:absolute;right:16px;bottom:16px;border:0;padding:11px 16px;
+    background:#fff;color:#111;border-radius:999px;cursor:pointer;
+    font:600 14px/1.1 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+    box-shadow:0 6px 16px rgba(15,15,15,.18);
+    display:inline-flex;gap:8px;align-items:center;
+    border:1px solid rgba(0,0,0,.06);
+  }
+  .gallery-modal{
+    position:fixed;
+    inset:0;
+    background:rgba(15,15,15,.72);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .25s ease;
+    z-index:40;
+  }
+  .gallery-modal.is-open{
+    opacity:1;
+    pointer-events:auto;
+  }
+  .gallery-modal__content{
+    background:#fff;
+    border-radius:18px;
+    padding:20px;
+    width:min(960px, 92vw);
+    max-height:90vh;
+    position:relative;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    overflow:hidden;
+  }
+  .gallery-modal__head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding-bottom:6px;
+    border-bottom:1px solid var(--border);
+  }
+  .gallery-modal__head h3{
+    margin:0;
+    font-size:18px;
+  }
+  .gallery-modal__close{
+    flex-shrink:0;
+    border:none;
+    background:#111;
+    color:#fff;
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(0,0,0,.25);
+  }
+  .gallery-modal__body{
+    flex:1 1 auto;
+    overflow:auto;
+    padding-top:8px;
+  }
+  .gallery-modal__grid{
+    display:grid;
+    gap:12px;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  }
+  .gallery-modal__grid img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:14px;
+  }
+  @media(max-width:600px){
+    .gallery-modal{
+      padding:10px;
+    }
+    .gallery-modal__content{
+      padding:16px;
+    }
+    .gallery-modal__grid img{
+      height:180px;
+    }
+  }
+  @media(max-width:900px){
+    .gallery-wrap{
+      overflow-x:auto;
+      overflow-y:hidden;
+      touch-action:pan-x;
+      -webkit-overflow-scrolling:touch;
+      padding-bottom:10px;
+      margin:12px 0;
+    }
+    .gallery{
+      --gap:12px;
+      grid-template-columns:
+        clamp(240px, 80vw, 360px)
+        clamp(150px, 50vw, 220px)
+        clamp(192px, 64vw, 288px);
+      grid-template-rows: clamp(126px, 38vw, 161px) clamp(126px, 38vw, 161px);
+      width:max-content;
+      gap:12px;
+      scroll-snap-type:x proximity;
+    }
+    .tile{scroll-snap-align:start}
+  }
+  /* Title row */
+  .title-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+  .title-row h1{font-size:22px;margin:4px 0 2px}
+  .rating{display:flex;align-items:center;gap:6px;color:var(--muted);font-weight:600}
+  .stars{color:var(--star)}
+  /* CTA strip */
+  .coupon{
+    flex:0 0 1;min-width:220px;background:#fff;border:2px dashed var(--brand);
+    color:#0a4d2b;border-radius:12px;padding:12px;font-weight:700
+  }
+  .coupon.secondary{border-color:#7c3aed;color:#3b0764}
+  .coupon small{display:block;font-weight:600;color:var(--muted)}
+  /* Sections */
+  section{margin-top:16px;border-top:1px solid var(--border);padding-top:16px}
+  section h2{font-size:18px;margin:0 0 10px}
+  .icons{display:flex;flex-wrap:wrap;gap:14px}
+  .iconchip{display:flex;align-items:center;gap:8px;background:var(--surface);
+    border:1px solid var(--border);padding:8px 10px;border-radius:12px;font-size:13px}
+  .inc-list{display:grid;gap:10px}
+  .inc-item{display:flex;gap:10px}
+  .inc-item .thumb{font-size:18px}
+  .card{
+    border:1px solid var(--border);border-radius:14px;padding:14px;background:#fff
+  }
+  .packages-grid{
+    display:grid;
+    gap:18px;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  }
+  .package-card{
+    position:relative;
+    border-radius:20px;
+    padding:20px;
+    background:linear-gradient(135deg,#ffffff,#f2fff8);
+    border:1px solid rgba(30,145,83,.18);
+    box-shadow:0 16px 32px rgba(15,45,28,.12);
+    overflow:hidden;
+  }
+  .package-card::after{
+    content:"";
+    position:absolute;
+    width:220px;height:220px;
+    top:-80px;right:-60px;
+    background:radial-gradient(circle,rgba(45,189,110,.25),transparent 60%);
+    pointer-events:none;
+  }
+  .package-tag{
+    position:absolute;
+    top:16px;right:16px;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    padding:4px 10px;
+    border-radius:999px;
+    background:rgba(255,255,255,.9);
+    border:1px solid rgba(0,0,0,.05);
+    font-weight:700;
+  }
+  .package-content{
+    position:relative;
+    z-index:1;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    height:100%;
+  }
+  .package-head{display:flex;flex-direction:column;gap:6px}
+  .package-head h3{margin:0;font-size:18px}
+  .package-duration{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-weight:600;
+    font-size:13px;
+    padding:4px 12px;
+    border-radius:999px;
+    background:rgba(30,145,83,.08);
+    color:var(--brand);
+    border:1px solid rgba(30,145,83,.2);
+    width:fit-content;
+  }
+  .package-perks{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    font-size:14px;
+  }
+  .package-perks li{
+    display:flex;
+    gap:6px;
+    align-items:flex-start;
+  }
+  .package-perks li::before{
+    content:"-";
+    color:var(--brand);
+    font-weight:700;
+  }
+  .package-perks li.perk-pill{
+    align-items:center;
+    padding:4px 12px;
+    border-radius:999px;
+    background:rgba(30,145,83,.08);
+    border:1px solid rgba(30,145,83,.2);
+    color:var(--brand);
+    font-weight:600;
+    font-size:13px;
+  }
+  .package-perks li.perk-pill::before{
+    content:"🎁";
+    font-size:15px;
+  }
+  .package-foot{
+    margin-top:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  .package-price{font-size:24px;font-weight:800;line-height:1}
+  .package-note{font-size:12px;color:var(--muted)}
+  .add{
+    background:var(--brand);
+    color:#fff;
+    border:none;
+    border-radius:999px;
+    padding:12px 20px;
+    font-weight:700;
+    cursor:pointer;
+    box-shadow:0 10px 24px rgba(30,145,83,.25);
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .add:hover{background:var(--brand-2);box-shadow:0 12px 26px rgba(45,189,110,.32)}
+  .add:active{transform:scale(.97)}
+  .muted{color:var(--muted)}
+  .grid-2{display:grid;gap:12px}
+  @media(min-width:760px){ .grid-2{grid-template-columns:1fr 1fr} }
+  /* Accordion */
+  .accordion{border:1px solid var(--border);border-radius:14px;overflow:hidden}
+  .acc-item + .acc-item{border-top:1px solid var(--border)}
+  .acc-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-weight:700;cursor:pointer;background:#fff}
+  .acc-body{padding:14px 16px;background:#fff;display:none}
+  .acc-item.open .acc-body{display:block}
+  /* Footer contact */
+  .foot{
+    margin:24px 0 60px;padding:16px;border:1px solid var(--border);border-radius:14px;background:#fcfdfc
+  }
+  .whats{display:inline-flex;align-items:center;gap:8px;background:#25d366;
+    color:#fff;padding:10px 14px;border-radius:999px;font-weight:800}
+  .map{width:100%;height:260px;border:0;border-radius:12px}
+  /* Review */
+  .review{
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:16px;
+    background:#fff;
+    box-shadow:none;
+  }
+  .review + .review{margin-top:14px}
+  .review-body{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;gap:10px}
+  .review-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+  .review-meta strong{font-size:16px}
+  .review-date{display:block;font-size:12px;color:var(--muted)}
+  .review-rating{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--muted)}
+  .stars-big{color:var(--star);font-size:18px}
+  .review-body p{margin:0;color:#2d2d2d;font-size:15px}
+  .review-tag{
+    align-self:flex-start;
+    padding:6px 14px;
+    border-radius:999px;
+    background:rgba(30,145,83,.1);
+    border:1px solid rgba(30,145,83,.2);
+    font-size:12px;
+    font-weight:700;
+    color:var(--brand);
+  }
+  .back-home{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    border-radius:999px;
+    background:#111;
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+    margin:16px 0 0;
+    width:fit-content;
+    box-shadow:0 6px 16px rgba(0,0,0,.18);
+  }
+  .back-home:hover{
+    background:#2b2b2b;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">
+    <span class="logo-mark">
+      <img src="assets/logo.png" alt="Logotipo MassoClin">
+    </span>
+    <div class="title">MassoClin</div>
+    <span class="pill">Ibaiti · PR</span>
+  </div>
+</header>
+
+<div class="container">
+  <a class="back-home" href="spa.html">← Voltar para a home</a>
+  <!-- Hero gallery -->
+  <div class="gallery-wrap" aria-label="Galeria de imagens do spa">
+    <div class="gallery">
+      <figure class="tile a"><img src="assets/IMG_20251106_102839.jpg" alt="Sala de atendimento MassoClin"></figure>
+      <figure class="tile b"><img src="assets/IMG_20251106_105939.jpg" alt="Massoterapeuta aplicando massagem relaxante"></figure>
+      <figure class="tile d"><img src="assets/1.jpg" alt="Clientes em momento de relaxamento"></figure>
+      <figure class="tile c">
+        <img src="assets/IMG_20251106_102022.jpg" alt="Bancada com chas e elementos de spa">
+        <button class="gallery-cta" type="button" aria-haspopup="dialog" aria-controls="galleryModal" aria-expanded="false">
+          Ver todas as fotos
+        </button>
+      </figure>
+    </div>
+  </div>
+
+  <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+    <div class="gallery-modal__content" role="dialog" aria-modal="true" aria-label="Todas as fotos do spa">
+      <div class="gallery-modal__head">
+        <h3>Galeria completa</h3>
+        <button class="gallery-modal__close" type="button" data-close-modal aria-label="Fechar galeria">&times;</button>
+      </div>
+      <div class="gallery-modal__body">
+        <div class="gallery-modal__grid">
+          <img src="assets/IMG_20251106_102839.jpg" alt="Sala principal pronta para atendimento">
+          <img src="assets/IMG_20251106_105939.jpg" alt="Massoterapeuta realizando massagem relaxante">
+          <img src="assets/IMG_20251106_102022.jpg" alt="Mesa com chás e elementos de spa">
+          <img src="assets/1.jpg" alt="Clientes em momento de relaxamento">
+          <img src="assets/IMG_20251106_101800.jpg" alt="Detalhes do ambiente aromático">
+          <img src="assets/IMG_20251106_103741.jpg" alt="Produtos de aromaterapia sobre a bancada">
+          <img src="assets/IMG_20251106_105928.jpg" alt="Toalhas e óleos essenciais organizados">
+          <img src="assets/IMG_20251106_102906.jpg" alt="Bule com chá servido no spa">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="title-row">
+    <div>
+      <h1>Acesso aos Pacotes MassoClin</h1>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span>4.9 · 31 avaliações</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section>
+    <h2>Sobre esta experiência</h2>
+    <p>Rejuvenesça mente, corpo e alma com rituais relaxantes e toques terapêuticos na <strong>MassoClin - Massoterapia e Yoga</strong>.</p>
+  </section>
+
+  <!-- Packages -->
+  <section>
+    <h2>Pacotes</h2>
+    <p class="muted">Três formatos de cuidado para presentear (ou se presentear), cada um entregue como um lindo cartão-presente.</p>
+    <div class="packages-grid" id="packs">
+      <article class="package-card">
+        <span class="package-tag">Essencial</span>
+        <div class="package-content">
+          <div class="package-head">
+            <span class="package-duration">1h de cuidado</span>
+            <h3>Opção Relax</h3>
+            <p class="muted">Pausa rápida com toque terapêutico completo.</p>
+          </div>
+          <ul class="package-perks">
+            <li>Escalda-pés com ervas aromáticas</li>
+            <li>Degustação acolhedora - 15 min</li>
+            <li>Massagem crânio-facial + relaxante corporal - 45 min</li>
+          </ul>
+          <div class="package-foot">
+            <div>
+              <div class="package-price">R$ 120,00</div>
+            </div>
+            <button class="add" data-pack="Opção Relax" data-price="R$ 120,00">Reservar</button>
+          </div>
+        </div>
+      </article>
+      <article class="package-card">
+        <span class="package-tag">Mais pedido</span>
+        <div class="package-content">
+          <div class="package-head">
+            <span class="package-duration">1h30 de cuidado</span>
+            <h3>Opção Premium</h3>
+            <p class="muted">Ritual completo para desacelerar corpo e mente.</p>
+          </div>
+          <ul class="package-perks">
+            <li>Escalda-pés com ervas especiais</li>
+            <li>Degustação sensorial - 20 min</li>
+            <li>Massagem crânio-facial + relaxante corporal - 70 min</li>
+          </ul>
+          <div class="package-foot">
+            <div>
+              <div class="package-price">R$ 170,00</div>
+            </div>
+            <button class="add" data-pack="Opção Premium" data-price="R$ 170,00">Reservar</button>
+          </div>
+        </div>
+      </article>
+      <article class="package-card">
+        <span class="package-tag">Luxo</span>
+        <div class="package-content">
+          <div class="package-head">
+            <span class="package-duration">2h de cuidado</span>
+            <h3>Opção Deluxe</h3>
+            <p class="muted">Dois momentos de massagem e mimo final exclusivo.</p>
+          </div>
+          <ul class="package-perks">
+            <li>Escalda-pés com ervas e sais minerais</li>
+            <li>Degustação autoral - 20 min</li>
+            <li>Massagem crânio-facial + relaxante corporal - 100 min</li>
+            <li class="perk-pill">Mimo surpresa pós-tratamento</li>
+          </ul>
+          <div class="package-foot">
+            <div>
+              <div class="package-price">R$ 220,00</div>
+            </div>
+            <button class="add" data-pack="Opção Deluxe" data-price="R$ 220,00">Reservar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- What's included -->
+  <section>
+    <h2>O que está incluso</h2>
+    <div class="inc-list">
+      <div class="inc-item"><div class="thumb">👍</div><div>Ambiente acolhedor com rituais tradicionais de SPA (escalda-pés, aromaterapia).</div></div>
+      <div class="inc-item"><div class="thumb">👍</div><div>Massagens relaxantes e crânio-faciais executadas por profissional qualificada.</div></div>
+      <div class="inc-item"><div class="thumb">👍</div><div>Degustação de chás/infusões para completar a experiência.</div></div>
+      <div class="inc-item"><div class="thumb">👍</div><div>Opções de duração: 1h, 1h30 ou 2h.</div></div>
+    </div>
+  </section>
+
+  <!-- What happens -->
+  <section class="grid-2">
+    <div class="card">
+      <h2>O que acontece no dia</h2>
+      <p>Chegue alguns minutos antes para uma recepção tranquila. Você será conduzida ao ritual de boas-vindas (escalda-pés com ervas aromáticas) e, em seguida, à massagem escolhida. O clima é calmo, com música suave e aromas relaxantes.</p>
+      <p>No final, você se sentirá leve, renovada e com a mente mais silenciosa.</p>
+    </div>
+    <div class="card">
+      <h2>Localização</h2>
+      <p class="muted">Rua Juventino de Araujo Bueno, 106 – Ibaiti, PR</p>
+      <iframe class="map" loading="lazy"
+        src="https://www.google.com/maps?q=Rua%20Juventino%20de%20Araujo%20Bueno%2C%20106%2C%20Ibaiti%2C%20PR&output=embed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Accordion -->
+  <section>
+    <div class="accordion" id="acc">
+      <div class="acc-item">
+        <div class="acc-head">Disponibilidade <span>+</span></div>
+        <div class="acc-body">
+          Atendimentos de segunda a sábado, mediante agendamento pelo WhatsApp. Feriados e horários estendidos sob consulta.
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head">Detalhes Importantes <span>+</span></div>
+        <div class="acc-body">
+          Chegue 10 minutos antes do início. Em caso de atraso, o tempo poderá ser descontado. Recomendado evitar refeições pesadas antes da sessão.
+        </div>
+      </div>
+      <div class="acc-item">
+        <div class="acc-head">Trocas, Remarcações e Cancelamentos <span>+</span></div>
+        <div class="acc-body">
+          Remarcações até 12h antes sem custo. Cancelamentos com reembolso integral em até 7 dias após a compra se não houver uso do serviço.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section>
+    <h2>O que dizem os clientes</h2>
+    <div class="card review">
+      <div class="review-body">
+        <div class="review-meta">
+          <div>
+            <strong>Juliana B.</strong>
+            <span class="review-date">Cliente desde 2022</span>
+          </div>
+          <div class="review-rating">
+            <span class="stars-big">★★★★★</span>
+            <span>5,0</span>
+          </div>
+        </div>
+        <p>"Amei a massagem! Ambiente calmo, a degustação é um charme e saí renovada."</p>
+        <span class="review-tag">Experiência Relax Premium</span>
+      </div>
+    </div>
+    <div class="card review">
+      <div class="review-body">
+        <div class="review-meta">
+          <div>
+            <strong>Camila M.</strong>
+            <span class="review-date">Presente de Dia das Mães</span>
+          </div>
+          <div class="review-rating">
+            <span class="stars-big">★★★★★</span>
+            <span>5,0</span>
+          </div>
+        </div>
+        <p>"Presenteei minha mãe e foi lindo ver ela realmente relaxar. Ela merecia esse cuidado há tempos."</p>
+        <span class="review-tag">Opção Deluxe</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Contact -->
+  <section class="foot">
+    <h2>Agendamento</h2>
+    <p>
+      <a class="whats" href="https://wa.me/5543991526809?text=Ol%C3%A1%20MassoClin!%20Quero%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">WhatsApp: (43) 9 9152-6809</a>
+    </p>
+    <p class="muted">Siga no Instagram: <a href="https://instagram.com/brunamassoclin" target="_blank" rel="noopener">@brunamassoclin</a></p>
+  </section>
+
+</div>
+
+<script>
+  // Gallery modal
+  (() =>{
+    const modal = document.getElementById("galleryModal");
+    const trigger = document.querySelector(".gallery-cta");
+    if(!modal || !trigger) return;
+
+    const setBodyScroll = locked => {
+      document.body.style.overflow = locked ? "hidden" : "";
+    };
+
+    const openModal = () => {
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden","false");
+      trigger.setAttribute("aria-expanded","true");
+      setBodyScroll(true);
+    };
+
+    const closeModal = () => {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden","true");
+      trigger.setAttribute("aria-expanded","false");
+      setBodyScroll(false);
+    };
+
+    trigger.addEventListener("click", openModal);
+    modal.addEventListener("click", evt => {
+      if(evt.target === modal){
+        closeModal();
+      }
+    });
+    modal.querySelectorAll("[data-close-modal]").forEach(btn=>{
+      btn.addEventListener("click", closeModal);
+    });
+    document.addEventListener("keydown", evt => {
+      if(evt.key === "Escape" && modal.classList.contains("is-open")){
+        closeModal();
+      }
+    });
+  })();
+
+  // Add to Cart -> WhatsApp message
+  const phone = "5543991526809";
+  function toWA(text){
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+    window.open(url, "_blank", "noopener");
+  }
+  document.querySelectorAll(".add").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const pack = btn.dataset.pack;
+      const price = btn.dataset.price;
+      const msg = `Olá MassoClin! Quero reservar o pacote *${pack}* (${price}).`;
+      toWA(msg);
+    });
+  });
+
+  // Accordion behavior
+  document.querySelectorAll(".acc-item .acc-head").forEach(h=>{
+    h.addEventListener("click",()=>{
+      const item = h.parentElement;
+      item.classList.toggle("open");
+      h.querySelector("span").textContent = item.classList.contains("open") ? "–" : "+";
+    });
+  });
+</script>
+
+</body>
+</html>
